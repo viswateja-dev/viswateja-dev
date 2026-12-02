@@ -32,12 +32,12 @@ Migrated the foundation's website from WordPress to a responsive React/Next.js a
 Rebuilt a long-running Telugu film-history and film-news site in Next.js, React and TypeScript on Vercel, including a scripted pipeline that recovered the site's archived content from the Wayback Machine and sanitized it before publishing.
 
 ## Tech I work with
-**Languages:** Java, TypeScript, JavaScript, SQL
-**Backend:** Spring Boot, Spring Security, Hibernate/JPA, NestJS, Node.js, REST APIs, webhooks
-**Frontend & mobile:** React, Next.js, React Native (Expo), Angular
-**Data:** PostgreSQL, Oracle SQL, MySQL
-**Quality & delivery:** Selenium WebDriver, TestNG, JUnit, Jenkins, GitHub Actions, CI/CD quality gates
-**Cloud & tools:** Vercel, Render, Cloudflare, AWS SES, Stripe, Razorpay, Claude Code
+- **Languages:** Java, TypeScript, JavaScript, SQL
+- **Backend:** Spring Boot, Spring Security, Hibernate/JPA, NestJS, Node.js, REST APIs, webhooks
+- **Frontend & mobile:** React, Next.js, React Native (Expo), Angular
+- **Data:** PostgreSQL, Oracle SQL, MySQL
+- **Quality & delivery:** Selenium WebDriver, TestNG, JUnit, Jenkins, GitHub Actions, CI/CD quality gates
+- **Cloud & tools:** Vercel, Render, Cloudflare, AWS SES, Stripe, Razorpay, Claude Code
 
 The source code for these projects belongs to the organizations I built them for and stays private. Public code samples are on the way.
 
